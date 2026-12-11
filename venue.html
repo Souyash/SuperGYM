@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Map & Stalls — SuperGym Classic 2026</title>
+  <meta name="description" content="Interactive ground map, venue branding rate card, and A–D zone stall charges at Durga Puja Ground, ITI More, Kalyani." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="SuperGym Classic 2026 Home">
+        <span class="brand-super">SUPER</span><span class="brand-gym">GYM</span>
+        <span class="brand-sub">CLASSIC 2026</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="championships.html">Championships</a>
+        <a href="sponsorships.html">Sponsorships</a>
+        <a href="venue.html" class="active">Field Map &amp; Stalls</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-open-modal="athlete">Compete</button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="sponsor">Sponsor Now</button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="index.html">Home</a>
+      <a href="championships.html">Championships</a>
+      <a href="sponsorships.html">Sponsorships</a>
+      <a href="venue.html">Field Map &amp; Stalls</a>
+      <div class="mobile-nav-ctas">
+        <button type="button" class="btn btn-outline" data-open-modal="athlete">Register to Compete</button>
+        <button type="button" class="btn btn-primary" data-open-modal="sponsor">Book Sponsorship</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">DURGA PUJA GROUND · ITI MORE, KALYANI</p>
+        <h1 class="section-title">FIELD MAP, BRANDING &amp; STALLS</h1>
+        <p class="page-hero-lead">A full-size ground with roads on all four sides and room for 10,000+ people. Explore sponsor positions 1–9, venue branding rates, and 52 exhibitor stalls.</p>
+      </div>
+    </section>
+
+    <!-- 04 · Interactive Field Map -->
+    <section class="section section-cream" id="field-map">
+      <div class="container">
+        <div class="map-layout">
+          <div class="map-canvas-wrap">
+            <div class="map-toolbar">
+              <span class="map-toolbar-title">DURGA PUJA GROUND · ITI MORE, KALYANI</span>
+              <span class="map-hint">Click or hover pins 1–9</span>
+            </div>
+
+            <!-- Interactive SVG Ground Map -->
+            <svg viewBox="0 0 800 560" class="ground-svg" role="img" aria-label="Interactive Field Map of Durga Puja Ground">
+              <!-- Outer Roads -->
+              <rect x="0" y="0" width="800" height="560" fill="#323437" />
+              <rect x="44" y="44" width="712" height="472" fill="#4f6d3a" stroke="#d9d2c5" stroke-width="2" />
+
+              <!-- Road Labels -->
+              <text x="400" y="27" fill="#e5e0d5" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="3">NORTH ROAD</text>
+              <text x="400" y="542" fill="#e5e0d5" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="2">MAIN ROAD · KALYANI MUNICIPALITY TO 3 NO MARKET</text>
+              <text x="22" y="280" fill="#e5e0d5" font-size="10" font-weight="700" text-anchor="middle" transform="rotate(-90 22 280)" letter-spacing="2">LAKE GATE ROAD</text>
+              <text x="778" y="280" fill="#e5e0d5" font-size="10" font-weight="700" text-anchor="middle" transform="rotate(90 778 280)" letter-spacing="2">PARI ROAD · ITI MORE TO CENTRAL PARK</text>
+
+              <!-- Turf texture grid -->
+              <rect x="60" y="60" width="680" height="440" fill="#5a7b42" rx="4" />
+
+              <!-- Top Row: Office, Theme Pavilion, C Zone, Arm Wrestling Stage -->
+              <rect x="70" y="68" width="66" height="36" fill="#f3efe6" stroke="#141414" stroke-width="1.5" rx="2" />
+              <text x="103" y="90" fill="#141414" font-size="9" font-weight="700" text-anchor="middle">OFFICE</text>
+
+              <rect x="142" y="68" width="90" height="36" fill="#202224" stroke="#f3efe6" stroke-width="1" rx="2" />
+              <text x="187" y="90" fill="#f3efe6" font-size="8.5" font-weight="700" text-anchor="middle">THEME PAVILION</text>
+
+              <!-- C Zone Top Stalls -->
+              <rect x="242" y="68" width="110" height="28" fill="#7c3aed" stroke="#fff" stroke-width="1" rx="2" />
+              <text x="297" y="86" fill="#fff" font-size="9" font-weight="700" text-anchor="middle">C ZONE STALLS</text>
+
+              <rect x="362" y="68" width="106" height="44" fill="#141414" stroke="#d11d24" stroke-width="2" rx="3" />
+              <text x="415" y="88" fill="#fff" font-size="9" font-weight="700" text-anchor="middle">ARM WRESTLING</text>
+              <text x="415" y="101" fill="#d11d24" font-size="8" font-weight="700" text-anchor="middle">STAGE</text>
+
+              <rect x="478" y="68" width="180" height="28" fill="#7c3aed" stroke="#fff" stroke-width="1" rx="2" />
+              <text x="568" y="86" fill="#fff" font-size="9" font-weight="700" text-anchor="middle">C ZONE STALLS</text>
+
+              <!-- Left: Green Room & Main Stage -->
+              <rect x="70" y="180" width="40" height="190" fill="#166534" stroke="#fff" stroke-width="1.5" rx="3" />
+              <text x="90" y="275" fill="#fff" font-size="10" font-weight="700" text-anchor="middle" transform="rotate(-90 90 275)">GREEN ROOM</text>
+
+              <rect x="116" y="190" width="66" height="170" fill="#141414" stroke="#d11d24" stroke-width="2.5" rx="4" />
+              <text x="149" y="270" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">MAIN</text>
+              <text x="149" y="284" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">STAGE</text>
+              <text x="149" y="298" fill="#facc15" font-size="7.5" font-weight="600" text-anchor="middle">BODYBUILDING</text>
+
+              <!-- Center: Selfie Zone, Ego Lifting, Strict Curl, D Zone -->
+              <rect x="240" y="246" width="38" height="68" fill="#1f2937" stroke="#facc15" stroke-width="1.5" rx="14" />
+              <text x="259" y="280" fill="#facc15" font-size="8" font-weight="700" text-anchor="middle" transform="rotate(-90 259 280)">SELFIE ZONE</text>
+
+              <rect x="315" y="244" width="76" height="72" fill="#141414" stroke="#fff" stroke-width="1.5" rx="4" />
+              <text x="353" y="278" fill="#fff" font-size="9.5" font-weight="700" text-anchor="middle">EGO LIFTING</text>
+              <text x="353" y="292" fill="#d11d24" font-size="8" font-weight="700" text-anchor="middle">ARENA</text>
+
+              <rect x="398" y="256" width="44" height="48" fill="#141414" stroke="#fff" stroke-width="1.2" rx="3" />
+              <text x="420" y="278" fill="#fff" font-size="8" font-weight="700" text-anchor="middle">STRICT</text>
+              <text x="420" y="290" fill="#fff" font-size="8" font-weight="700" text-anchor="middle">CURL</text>
+
+              <!-- D Zone Center-Right -->
+              <rect x="466" y="250" width="150" height="58" fill="#dc2626" stroke="#fff" stroke-width="1" rx="3" />
+              <text x="541" y="283" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">D ZONE STALLS</text>
+
+              <!-- Right: B Zone & Entry -->
+              <rect x="692" y="68" width="38" height="175" fill="#15803d" stroke="#fff" stroke-width="1" rx="2" />
+              <text x="711" y="155" fill="#fff" font-size="9" font-weight="700" text-anchor="middle" transform="rotate(90 711 155)">B ZONE (B10–B6)</text>
+
+              <rect x="688" y="258" width="56" height="42" fill="#d11d24" stroke="#fff" stroke-width="2" rx="3" />
+              <text x="716" y="283" fill="#fff" font-size="10" font-weight="800" text-anchor="middle">ENTRY</text>
+
+              <rect x="692" y="314" width="38" height="176" fill="#15803d" stroke="#fff" stroke-width="1" rx="2" />
+              <text x="711" y="402" fill="#fff" font-size="9" font-weight="700" text-anchor="middle" transform="rotate(90 711 402)">B ZONE (B5–B1)</text>
+
+              <!-- Bottom: A Zone & Lifting Stage -->
+              <rect x="70" y="458" width="160" height="32" fill="#0284c7" stroke="#fff" stroke-width="1" rx="2" />
+              <text x="150" y="478" fill="#fff" font-size="9" font-weight="700" text-anchor="middle">A ZONE · KITCHENS</text>
+
+              <rect x="242" y="438" width="124" height="50" fill="#141414" stroke="#d11d24" stroke-width="2" rx="3" />
+              <text x="304" y="462" fill="#fff" font-size="9.5" font-weight="700" text-anchor="middle">LIFTING STAGE</text>
+              <text x="304" y="476" fill="#9ca3af" font-size="7.5" font-weight="600" text-anchor="middle">STRENGTHLIFTING</text>
+
+              <rect x="378" y="458" width="302" height="32" fill="#0284c7" stroke="#fff" stroke-width="1" rx="2" />
+              <text x="529" y="478" fill="#fff" font-size="9" font-weight="700" text-anchor="middle">A ZONE · KITCHENS &amp; STALLS</text>
+
+              <!-- Interactive Sponsor Pins 1-9 -->
+              <g class="map-pins">
+                <g class="map-pin" data-spot="1" tabindex="0" role="button" aria-label="Spot 1: Welcome Gate">
+                  <circle cx="672" cy="279" r="14" class="pin-circle" />
+                  <text x="672" y="284" class="pin-text">1</text>
+                </g>
+                <g class="map-pin" data-spot="2" tabindex="0" role="button" aria-label="Spot 2: Back Stage, main stage">
+                  <circle cx="116" cy="212" r="14" class="pin-circle" />
+                  <text x="116" y="217" class="pin-text">2</text>
+                </g>
+                <g class="map-pin" data-spot="3" tabindex="0" role="button" aria-label="Spot 3: Green Room">
+                  <circle cx="90" cy="186" r="14" class="pin-circle" />
+                  <text x="90" y="191" class="pin-text">3</text>
+                </g>
+                <g class="map-pin" data-spot="4" tabindex="0" role="button" aria-label="Spot 4: Selfie Zone">
+                  <circle cx="259" cy="240" r="14" class="pin-circle" />
+                  <text x="259" y="245" class="pin-text">4</text>
+                </g>
+                <g class="map-pin" data-spot="5" tabindex="0" role="button" aria-label="Spot 5: LED Giant Screen">
+                  <circle cx="195" cy="205" r="14" class="pin-circle" />
+                  <text x="195" y="210" class="pin-text">5</text>
+                </g>
+                <g class="map-pin" data-spot="6" tabindex="0" role="button" aria-label="Spot 6: Branding Towers">
+                  <circle cx="348" cy="185" r="14" class="pin-circle" />
+                  <text x="348" y="190" class="pin-text">6</text>
+                </g>
+                <g class="map-pin" data-spot="7" tabindex="0" role="button" aria-label="Spot 7: Box Pillars">
+                  <circle cx="430" cy="368" r="14" class="pin-circle" />
+                  <text x="430" y="373" class="pin-text">7</text>
+                </g>
+                <g class="map-pin" data-spot="8" tabindex="0" role="button" aria-label="Spot 8: Emergency Gate">
+                  <circle cx="52" cy="152" r="14" class="pin-circle" />
+                  <text x="52" y="157" class="pin-text">8</text>
+                </g>
+                <g class="map-pin" data-spot="9" tabindex="0" role="button" aria-label="Spot 9: Back Gate">
+                  <circle cx="728" cy="500" r="14" class="pin-circle" />
+                  <text x="728" y="505" class="pin-text">9</text>
+                </g>
+              </g>
+            </svg>
+
+            <div class="map-selected-bar" id="mapSelectedBar">
+              <div class="selected-info">
+                <span class="selected-badge" id="selectedSpotNum">1</span>
+                <div>
+                  <strong id="selectedSpotName">Welcome Gate</strong>
+                  <span class="selected-price" id="selectedSpotPrice">₹1,00,000</span>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="bookSpotBtn">Inquire This Spot</button>
+            </div>
+          </div>
+
+          <div class="map-legend">
+            <p class="eyebrow">08 · FIELD MAP</p>
+            <h2 class="section-title">WHERE YOUR BRAND LIVES</h2>
+            <p class="section-copy">
+              Durga Puja Ground, ITI More: a full-size ground with roads on all four sides and room for 10,000+ people. Every number is a sponsor position.
+            </p>
+
+            <div class="sponsor-spots-list" id="sponsorSpotsList">
+              <button type="button" class="spot-row active" data-spot="1" data-name="Welcome Gate" data-price="₹1,00,000">
+                <span class="spot-num">1</span>
+                <span class="spot-name">Welcome Gate</span>
+                <span class="spot-price">₹1,00,000</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="2" data-name="Back Stage, main stage" data-price="₹1,50,000">
+                <span class="spot-num">2</span>
+                <span class="spot-name">Back Stage, main stage</span>
+                <span class="spot-price">₹1,50,000</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="3" data-name="Green Room" data-price="On request">
+                <span class="spot-num">3</span>
+                <span class="spot-name">Green Room</span>
+                <span class="spot-price spot-request">On request</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="4" data-name="Selfie Zone" data-price="₹40,000">
+                <span class="spot-num">4</span>
+                <span class="spot-name">Selfie Zone</span>
+                <span class="spot-price">₹40,000</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="5" data-name="LED Giant Screen, 30 sec" data-price="₹5,000">
+                <span class="spot-num">5</span>
+                <span class="spot-name">LED Giant Screen, 30 sec</span>
+                <span class="spot-price">₹5,000</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="6" data-name="Branding Towers ×6, each" data-price="₹30,000">
+                <span class="spot-num">6</span>
+                <span class="spot-name">Branding Towers ×6, each</span>
+                <span class="spot-price">₹30,000</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="7" data-name="Box Pillars ×14, each" data-price="₹10,000">
+                <span class="spot-num">7</span>
+                <span class="spot-name">Box Pillars ×14, each</span>
+                <span class="spot-price">₹10,000</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="8" data-name="Emergency Gate" data-price="₹50,000">
+                <span class="spot-num">8</span>
+                <span class="spot-name">Emergency Gate</span>
+                <span class="spot-price">₹50,000</span>
+              </button>
+              <button type="button" class="spot-row" data-spot="9" data-name="Back Gate" data-price="On request">
+                <span class="spot-num">9</span>
+                <span class="spot-name">Back Gate</span>
+                <span class="spot-price spot-request">On request</span>
+              </button>
+            </div>
+
+            <p class="map-footnote">Stall zones A–D are marked by colour. Illustrative layout.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 · Venue Branding -->
+    <section class="section section-light" id="venue-branding">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">08B · VENUE BRANDING RATE CARD</p>
+            <h2 class="section-title">OWN A SPOT ON THE GROUND</h2>
+          </div>
+          <p class="section-aside">
+            Fixed positions on the official field map, seen all day by everyone on the ground.
+          </p>
+        </div>
+
+        <div class="venue-branding-grid">
+          <div class="venue-note-card">
+            <h3>DURGA PUJA GROUND · ITI MORE</h3>
+            <p>The same ground at Durga Puja: the ITI More pandal and its crowds. Charges as published by the organiser. Positions are marked on the official ground plan.</p>
+            <a href="#field-map" class="btn btn-outline btn-sm">View on Interactive Map</a>
+          </div>
+
+          <div class="venue-rates-list">
+            <button type="button" class="venue-rate-row" data-open-modal="sponsor" data-prefill="Emergency Gate (₹50,000)">
+              <span class="vr-name">Emergency Gate</span>
+              <span class="vr-price">₹50,000</span>
+            </button>
+            <button type="button" class="venue-rate-row" data-open-modal="sponsor" data-prefill="Side Gate (₹50,000)">
+              <span class="vr-name">Side Gate</span>
+              <span class="vr-price">₹50,000</span>
+            </button>
+            <button type="button" class="venue-rate-row" data-open-modal="sponsor" data-prefill="Selfie Zone (₹40,000)">
+              <span class="vr-name">Selfie Zone</span>
+              <span class="vr-price">₹40,000</span>
+            </button>
+            <button type="button" class="venue-rate-row" data-open-modal="sponsor" data-prefill="Branding Towers ×6 (₹30,000 each)">
+              <span class="vr-name">Branding Tower <span class="vr-spec">· 12'×6', 6 towers, each</span></span>
+              <span class="vr-price">₹30,000</span>
+            </button>
+            <button type="button" class="venue-rate-row" data-open-modal="sponsor" data-prefill="Road Gate (₹25,000)">
+              <span class="vr-name">Road Gate</span>
+              <span class="vr-price">₹25,000</span>
+            </button>
+            <button type="button" class="venue-rate-row" data-open-modal="sponsor" data-prefill="Box Pillars ×14 (₹10,000 each)">
+              <span class="vr-name">Box Pillar <span class="vr-spec">· 6'×4'</span></span>
+              <span class="vr-price">₹10,000</span>
+            </button>
+            <button type="button" class="venue-rate-row" data-open-modal="sponsor" data-prefill="LED Giant Screen, 30 sec (₹5,000)">
+              <span class="vr-name">LED Giant Screen <span class="vr-spec">· 30-sec ad</span></span>
+              <span class="vr-price">₹5,000</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · Stall Charges -->
+    <section class="section section-cream" id="stalls">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">09 · EXHIBITOR STALLS</p>
+            <h2 class="section-title">52 STALLS ON THE GROUND</h2>
+          </div>
+          <p class="section-aside">
+            Put your nutrition, apparel, equipment or food brand directly in front of 10,000+ visitors.
+          </p>
+        </div>
+
+        <div class="stalls-grid">
+          <div class="stall-card zone-a">
+            <div class="stall-zone-bar">A ZONE</div>
+            <div class="stall-body">
+              <div class="stall-size">10' × 8' Stall</div>
+              <div class="stall-price">₹20,000<span>/-</span></div>
+              <p>Prime south-side frontage alongside the Strengthlifting Stage and Kitchens.</p>
+              <button type="button" class="btn btn-outline btn-sm" data-open-modal="sponsor" data-prefill="A Zone Stall (10'x8' - ₹20,000)">Book A Zone</button>
+            </div>
+          </div>
+
+          <div class="stall-card zone-b">
+            <div class="stall-zone-bar">B ZONE</div>
+            <div class="stall-body">
+              <div class="stall-size">10' × 7' Stall</div>
+              <div class="stall-price">₹15,000<span>/-</span></div>
+              <p>High-footfall east corridor flanking the Main Entry on Pari Road.</p>
+              <button type="button" class="btn btn-outline btn-sm" data-open-modal="sponsor" data-prefill="B Zone Stall (10'x7' - ₹15,000)">Book B Zone</button>
+            </div>
+          </div>
+
+          <div class="stall-card zone-c">
+            <div class="stall-zone-bar">C ZONE</div>
+            <div class="stall-body">
+              <div class="stall-size">10' × 7' Stall</div>
+              <div class="stall-price">₹15,000<span>/-</span></div>
+              <p>North-side row framing the PAFI Arm Wrestling Stage and Theme Pavilion.</p>
+              <button type="button" class="btn btn-outline btn-sm" data-open-modal="sponsor" data-prefill="C Zone Stall (10'x7' - ₹15,000)">Book C Zone</button>
+            </div>
+          </div>
+
+          <div class="stall-card zone-d">
+            <div class="stall-zone-bar">D ZONE</div>
+            <div class="stall-body">
+              <div class="stall-size">10' × 7' Stall</div>
+              <div class="stall-price">₹15,000<span>/-</span></div>
+              <p>Central arena island right next to Ego Lifting, Strict Curl and Selfie Zone.</p>
+              <button type="button" class="btn btn-outline btn-sm" data-open-modal="sponsor" data-prefill="D Zone Stall (10'x7' - ₹15,000)">Book D Zone</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section section-red-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <p class="eyebrow eyebrow-white">26–27 DEC 2026 · KALYANI</p>
+          <h2 class="section-title text-white">READY TO STEP ONTO THE GROUND?</h2>
+          <p class="cta-banner-sub">Lock in your sponsorship position, book a stall, or register your interest as a competitor.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <button type="button" class="btn btn-dark" data-open-modal="sponsor">Book Sponsorship / Stall</button>
+          <button type="button" class="btn btn-white-outline" data-open-modal="athlete">Athlete Registration</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-lockup footer-brand">
+          <span class="brand-super">SUPER</span><span class="brand-gym">GYM</span>
+          <span class="brand-sub">CLASSIC 2026</span>
+        </div>
+        <p class="footer-note">Organised by O2XYZEN Supergym · Durga Puja Ground, ITI More, Kalyani</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="championships.html">Championships</a>
+        <a href="sponsorships.html">Sponsorships</a>
+        <a href="venue.html">Field Map &amp; Stalls</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inquiry / Registration Modal -->
+  <div class="modal-backdrop" id="inquiryModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <p class="eyebrow" id="modalEyebrow">SPONSORSHIP &amp; STALL INQUIRY</p>
+      <h2 class="modal-title" id="modalTitle">BOOK YOUR POSITION</h2>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab active" data-tab="sponsor">Sponsor / Stall</button>
+        <button type="button" class="modal-tab" data-tab="athlete">Athlete Registration</button>
+      </div>
+
+      <form id="inquiryForm" class="inquiry-form">
+        <div class="form-row">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="Your name" />
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone / WhatsApp Number *</label>
+          <input type="tel" id="phone" name="phone" required placeholder="+91 98XXX XXXXX" />
+        </div>
+        <div class="form-row" id="brandRow">
+          <label for="brandName">Brand / Company / Gym Name</label>
+          <input type="text" id="brandName" name="brandName" placeholder="Brand or organisation" />
+        </div>
+        <div class="form-row">
+          <label for="interestSelect" id="interestLabel">Selected Position / Zone</label>
+          <select id="interestSelect" name="interest">
+            <option value="Welcome Gate (₹1,00,000)">1 · Welcome Gate (₹1,00,000)</option>
+            <option value="Back Stage, main stage (₹1,50,000)">2 · Back Stage, main stage (₹1,50,000)</option>
+            <option value="Green Room (On request)">3 · Green Room (On request)</option>
+            <option value="Selfie Zone (₹40,000)">4 · Selfie Zone (₹40,000)</option>
+            <option value="LED Giant Screen, 30 sec (₹5,000)">5 · LED Giant Screen, 30 sec (₹5,000)</option>
+            <option value="Branding Towers ×6 (₹30,000 each)">6 · Branding Towers ×6 (₹30,000 each)</option>
+            <option value="Box Pillars ×14 (₹10,000 each)">7 · Box Pillars ×14 (₹10,000 each)</option>
+            <option value="Emergency Gate (₹50,000)">8 · Emergency Gate (₹50,000)</option>
+            <option value="Back Gate (On request)">9 · Back Gate (On request)</option>
+            <option value="A Zone Stall (10'x8' - ₹20,000)">A Zone Stall (10'×8' · ₹20,000)</option>
+            <option value="B Zone Stall (10'x7' - ₹15,000)">B Zone Stall (10'×7' · ₹15,000)</option>
+            <option value="C Zone Stall (10'x7' - ₹15,000)">C Zone Stall (10'×7' · ₹15,000)</option>
+            <option value="D Zone Stall (10'x7' - ₹15,000)">D Zone Stall (10'×7' · ₹15,000)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="notes">Additional Notes</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Weight category, brand requirements, or questions..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+      </form>
+
+      <div id="formSuccess" class="form-success" hidden>
+        <div class="success-icon">&#10003;</div>
+        <h3>Inquiry Ready!</h3>
+        <p id="successSummary"></p>
+        <button type="button" class="btn btn-outline btn-sm" id="copySummaryBtn">Copy Inquiry Summary</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>

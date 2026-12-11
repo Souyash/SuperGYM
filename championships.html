@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Championships — SuperGym Classic 2026</title>
+  <meta name="description" content="Five championships across two days at SuperGym Classic 2026 in Kalyani: Arm Wrestling, Strict Curl, Ego Lifting, Fitness Championship, and Strengthlifting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="SuperGym Classic 2026 Home">
+        <span class="brand-super">SUPER</span><span class="brand-gym">GYM</span>
+        <span class="brand-sub">CLASSIC 2026</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="championships.html" class="active">Championships</a>
+        <a href="sponsorships.html">Sponsorships</a>
+        <a href="venue.html">Field Map &amp; Stalls</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-open-modal="athlete">Compete</button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="sponsor">Sponsor Now</button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="index.html">Home</a>
+      <a href="championships.html">Championships</a>
+      <a href="sponsorships.html">Sponsorships</a>
+      <a href="venue.html">Field Map &amp; Stalls</a>
+      <div class="mobile-nav-ctas">
+        <button type="button" class="btn btn-outline" data-open-modal="athlete">Register to Compete</button>
+        <button type="button" class="btn btn-primary" data-open-modal="sponsor">Book Sponsorship</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">02 · THE GAMES · 26–27 DEC 2026</p>
+        <h1 class="section-title">FIVE CHAMPIONSHIPS</h1>
+        <p class="page-hero-lead">Every one is a stage, a crowd and a camera for your brand. Backed by PAFI, the WB Armwrestling Association and the WB Strengthlifting Association.</p>
+      </div>
+    </section>
+
+    <!-- 02 · The Games (Five Championships) -->
+    <section class="section section-light" id="championships">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">02 · THE GAMES</p>
+            <h2 class="section-title">FIVE CHAMPIONSHIPS</h2>
+          </div>
+          <p class="section-aside">
+            Every one is a stage, a crowd and a camera for your brand.
+          </p>
+        </div>
+
+        <div class="championships-list">
+          <article class="champ-row" data-champ="Arm Wrestling">
+            <div class="champ-num">01</div>
+            <div class="champ-name">
+              <h3>ARM WRESTLING</h3>
+              <span class="champ-tag">Dedicated Stage · ₹20,000 Men Open COC</span>
+            </div>
+            <div class="champ-desc">
+              PAFI and WB Armwrestling Association. Right and left hand, junior and women. Men Open COC for ₹20,000.
+            </div>
+            <button type="button" class="btn btn-outline btn-sm champ-btn" data-open-modal="athlete" data-prefill="Arm Wrestling">Register</button>
+          </article>
+
+          <article class="champ-row" data-champ="Strict Curl">
+            <div class="champ-num">02</div>
+            <div class="champ-name">
+              <h3>STRICT CURL</h3>
+              <span class="champ-tag">First Time in Bengal</span>
+            </div>
+            <div class="champ-desc">
+              First time in Bengal. Men 65, 80 and 80+ kg, and Women Open.
+            </div>
+            <button type="button" class="btn btn-outline btn-sm champ-btn" data-open-modal="athlete" data-prefill="Strict Curl">Register</button>
+          </article>
+
+          <article class="champ-row" data-champ="Ego Lifting">
+            <div class="champ-num">03</div>
+            <div class="champ-name">
+              <h3>EGO LIFTING</h3>
+              <span class="champ-tag">Central Arena Showdown</span>
+            </div>
+            <div class="champ-desc">
+              Max-weight showdown: weighted dips and pull-ups, dumbbell press, EZ-bar curl, rack pull.
+            </div>
+            <button type="button" class="btn btn-outline btn-sm champ-btn" data-open-modal="athlete" data-prefill="Ego Lifting">Register</button>
+          </article>
+
+          <article class="champ-row" data-champ="Fitness Championship">
+            <div class="champ-num">04</div>
+            <div class="champ-name">
+              <h3>FITNESS CHAMPIONSHIP</h3>
+              <span class="champ-tag">Main Stage Spotlight</span>
+            </div>
+            <div class="champ-desc">
+              Bodybuilding, men's and women's physique and denim model, on the main stage.
+            </div>
+            <button type="button" class="btn btn-outline btn-sm champ-btn" data-open-modal="athlete" data-prefill="Fitness Championship">Register</button>
+          </article>
+
+          <article class="champ-row" data-champ="Strengthlifting">
+            <div class="champ-num">05</div>
+            <div class="champ-name">
+              <h3>STRENGTHLIFTING</h3>
+              <span class="champ-tag">Lifting Stage · Official WB Assoc.</span>
+            </div>
+            <div class="champ-desc">
+              Open WB Strengthlifting with the WB Strengthlifting Association, plus incline bench press.
+            </div>
+            <button type="button" class="btn btn-outline btn-sm champ-btn" data-open-modal="athlete" data-prefill="Strengthlifting">Register</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · Games & Merch -->
+    <section class="section section-light" id="games-merch">
+      <div class="container">
+        <p class="eyebrow">06 · GAMES &amp; MERCH</p>
+        <h2 class="section-title">PUT YOUR NAME ON A CHAMPIONSHIP</h2>
+
+        <div class="games-merch-grid">
+          <div class="game-sponsor-box">
+            <span class="gm-kicker">INDIVIDUAL GAME SPONSOR</span>
+            <div class="gm-tier">
+              <span>1 GAME</span>
+              <strong>₹30,000</strong>
+            </div>
+            <div class="gm-tier">
+              <span>2 GAMES</span>
+              <strong>₹50,000</strong>
+            </div>
+            <p class="gm-desc">
+              Choose from Bodybuilding, Arm Wrestling, Ego Lifting, Powerlifting, Strength Lifting, Strict Curl, Denim Model, Women's Physique and Men's Physique.
+            </p>
+            <div class="gm-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-modal="sponsor" data-prefill="Individual Game Sponsor - 1 Game (₹30,000)">Sponsor 1 Game</button>
+              <button type="button" class="btn btn-outline btn-sm" data-open-modal="sponsor" data-prefill="Individual Game Sponsor - 2 Games (₹50,000)">Sponsor 2 Games</button>
+            </div>
+          </div>
+
+          <div class="merch-sponsor-box">
+            <span class="gm-kicker">MERCHANDISE</span>
+            <div class="merch-list">
+              <button type="button" class="merch-row" data-open-modal="sponsor" data-prefill="T-Shirt Sponsor (₹35,000)">
+                <div>
+                  <strong>T-Shirt Sponsor</strong>
+                  <span>Event T-shirts worn across the ground</span>
+                </div>
+                <span class="merch-price">₹35,000</span>
+              </button>
+              <button type="button" class="merch-row" data-open-modal="sponsor" data-prefill="Game T-Shirt Sponsor (₹10,000)">
+                <div>
+                  <strong>Game T-Shirt Sponsor</strong>
+                  <span>T-shirts for one championship</span>
+                </div>
+                <span class="merch-price">₹10,000</span>
+              </button>
+              <button type="button" class="merch-row" data-open-modal="sponsor" data-prefill="Trophy &amp; Medal Sponsor (₹50,000)">
+                <div>
+                  <strong>Trophy &amp; Medal Sponsor</strong>
+                  <span>On every trophy and medal</span>
+                </div>
+                <span class="merch-price">₹50,000</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section section-red-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <p class="eyebrow eyebrow-white">26–27 DEC 2026 · KALYANI</p>
+          <h2 class="section-title text-white">READY TO STEP ONTO THE GROUND?</h2>
+          <p class="cta-banner-sub">Lock in your sponsorship position, book a stall, or register your interest as a competitor.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <button type="button" class="btn btn-dark" data-open-modal="sponsor">Book Sponsorship / Stall</button>
+          <button type="button" class="btn btn-white-outline" data-open-modal="athlete">Athlete Registration</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-lockup footer-brand">
+          <span class="brand-super">SUPER</span><span class="brand-gym">GYM</span>
+          <span class="brand-sub">CLASSIC 2026</span>
+        </div>
+        <p class="footer-note">Organised by O2XYZEN Supergym · Durga Puja Ground, ITI More, Kalyani</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="championships.html">Championships</a>
+        <a href="sponsorships.html">Sponsorships</a>
+        <a href="venue.html">Field Map &amp; Stalls</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inquiry / Registration Modal -->
+  <div class="modal-backdrop" id="inquiryModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <p class="eyebrow" id="modalEyebrow">SPONSORSHIP &amp; STALL INQUIRY</p>
+      <h2 class="modal-title" id="modalTitle">BOOK YOUR POSITION</h2>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab active" data-tab="sponsor">Sponsor / Stall</button>
+        <button type="button" class="modal-tab" data-tab="athlete">Athlete Registration</button>
+      </div>
+
+      <form id="inquiryForm" class="inquiry-form">
+        <div class="form-row">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="Your name" />
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone / WhatsApp Number *</label>
+          <input type="tel" id="phone" name="phone" required placeholder="+91 98XXX XXXXX" />
+        </div>
+        <div class="form-row" id="brandRow">
+          <label for="brandName">Brand / Company / Gym Name</label>
+          <input type="text" id="brandName" name="brandName" placeholder="Brand or organisation" />
+        </div>
+        <div class="form-row">
+          <label for="interestSelect" id="interestLabel">Selected Position / Zone</label>
+          <select id="interestSelect" name="interest">
+            <option value="Welcome Gate (₹1,00,000)">1 · Welcome Gate (₹1,00,000)</option>
+            <option value="Back Stage, main stage (₹1,50,000)">2 · Back Stage, main stage (₹1,50,000)</option>
+            <option value="Green Room (On request)">3 · Green Room (On request)</option>
+            <option value="Selfie Zone (₹40,000)">4 · Selfie Zone (₹40,000)</option>
+            <option value="LED Giant Screen, 30 sec (₹5,000)">5 · LED Giant Screen, 30 sec (₹5,000)</option>
+            <option value="Branding Towers ×6 (₹30,000 each)">6 · Branding Towers ×6 (₹30,000 each)</option>
+            <option value="Box Pillars ×14 (₹10,000 each)">7 · Box Pillars ×14 (₹10,000 each)</option>
+            <option value="Emergency Gate (₹50,000)">8 · Emergency Gate (₹50,000)</option>
+            <option value="Back Gate (On request)">9 · Back Gate (On request)</option>
+            <option value="A Zone Stall (10'x8' - ₹20,000)">A Zone Stall (10'×8' · ₹20,000)</option>
+            <option value="B Zone Stall (10'x7' - ₹15,000)">B Zone Stall (10'×7' · ₹15,000)</option>
+            <option value="C Zone Stall (10'x7' - ₹15,000)">C Zone Stall (10'×7' · ₹15,000)</option>
+            <option value="D Zone Stall (10'x7' - ₹15,000)">D Zone Stall (10'×7' · ₹15,000)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="notes">Additional Notes</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Weight category, brand requirements, or questions..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+      </form>
+
+      <div id="formSuccess" class="form-success" hidden>
+        <div class="success-icon">&#10003;</div>
+        <h3>Inquiry Ready!</h3>
+        <p id="successSummary"></p>
+        <button type="button" class="btn btn-outline btn-sm" id="copySummaryBtn">Copy Inquiry Summary</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
