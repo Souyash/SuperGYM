@@ -3,157 +3,332 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SuperGym Classic 2026 — Bengal's Biggest Strength Showdown</title>
-  <meta name="description" content="Two days. One ground. Five championships. SuperGym Classic 2026 at Durga Puja Ground, ITI More, Kalyani on 26–27 Dec 2026." />
+  <title>O2xygen Supergym — SuperGym Classic 2026</title>
+  <meta name="description" content="O2xygen Supergym presents SuperGym Classic 2026 at Durga Puja Ground, ITI More, Kalyani (26–27 Dec 2026). Championships, Sponsorships, Stall Booking & Contact." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
-  <!-- Header / Navigation -->
+  <!-- 1. Heading of Website + Hamburger Menu -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="index.html" class="brand-lockup" aria-label="SuperGym Classic 2026 Home">
-        <span class="brand-super">SUPER</span><span class="brand-gym">GYM</span>
+      <a href="index.html" class="brand-lockup" aria-label="O2xygen Supergym Home">
+        <span class="brand-super">O2XYZEN</span><span class="brand-gym">SUPERGYM</span>
         <span class="brand-sub">CLASSIC 2026</span>
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="index.html" class="active">Home</a>
-        <a href="championships.html">Championships</a>
-        <a href="sponsorships.html">Sponsorships</a>
-        <a href="venue.html">Field Map &amp; Stalls</a>
+        <a href="#about">About</a>
+        <a href="#upcoming-events">Events</a>
+        <a href="#sports-events">SE 1–8</a>
+        <a href="#sponsorships">Sponsorships</a>
+        <a href="#stalls-topview">Stalls</a>
+        <a href="#contacts">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="btn btn-outline btn-sm" data-open-modal="athlete">Compete</button>
-        <button type="button" class="btn btn-primary btn-sm" data-open-modal="sponsor">Sponsor Now</button>
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="sponsor">Book Now</button>
+        <button type="button" class="hamburger-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Drawer -->
+    <!-- Hamburger Drawer (always available on mobile & desktop toggle) -->
     <div class="mobile-nav" id="mobileNav" hidden>
-      <a href="index.html">Home</a>
-      <a href="championships.html">Championships</a>
-      <a href="sponsorships.html">Sponsorships</a>
-      <a href="venue.html">Field Map &amp; Stalls</a>
+      <a href="#banner">Homepage Banner</a>
+      <a href="#about">About O2xygen Supergym</a>
+      <a href="#upcoming-events">Upcoming Events</a>
+      <a href="#sports-events">Sports Events (SE 1 – SE 8)</a>
+      <a href="#sponsorships">Sponsorship Categories</a>
+      <a href="#stalls-topview">Stalls Top View &amp; Booking</a>
+      <a href="#contacts">Contact Persons &amp; Meetings</a>
       <div class="mobile-nav-ctas">
-        <button type="button" class="btn btn-outline" data-open-modal="athlete">Register to Compete</button>
-        <button type="button" class="btn btn-primary" data-open-modal="sponsor">Book Sponsorship</button>
+        <a href="championships.html" class="btn btn-outline btn-sm">Championships Page</a>
+        <a href="sponsorships.html" class="btn btn-outline btn-sm">Sponsorships Page</a>
+        <a href="venue.html" class="btn btn-outline btn-sm">Field Map Page</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-visual">
-        <img src="assets/hero-arena.jpg" alt="SuperGym Classic 2026 Illuminated Strength Arena" class="hero-bg-img" />
-        <div class="hero-visual-overlay"></div>
-        <div class="hero-visual-content">
-          <p class="hero-kicker">BIGGEST <span class="text-red">SPORTS FESTIVAL</span> OF BENGAL</p>
-          <div class="hero-logo-stack" aria-label="SuperGym Classic">
-            <div class="hero-logo-main">
-              <span class="white">SUPER</span><span class="red">GYM</span>
-            </div>
-            <div class="hero-logo-classic">
-              <span class="line"></span>
-              <span>CLASSIC</span>
-              <span class="line"></span>
+    <!-- 2. Homepage Banner (Grid Image + Slide of Images) -->
+    <section class="banner-section" id="banner">
+      <div class="banner-grid-wrap">
+        <div class="banner-slider" aria-label="Event Highlights Slider">
+          <div class="slide active">
+            <img src="assets/hero-arena.jpg" alt="SuperGym Classic 2026 Main Arena" />
+            <div class="slide-overlay"></div>
+            <div class="slide-caption">
+              <span class="deck-tag">26–27 DEC 2026 · KALYANI</span>
+              <h1>BENGAL'S BIGGEST STRENGTH SHOWDOWN</h1>
+              <p>Two days. One ground. Five championships. 2,000+ athletes &amp; 10,000+ visitors.</p>
+              <div class="hero-cta-row">
+                <a href="#sports-events" class="btn btn-primary">Explore SE 1–8</a>
+                <a href="#stalls-topview" class="btn btn-white-outline">Book a Stall</a>
+              </div>
             </div>
           </div>
-          <div class="hero-visual-badges">
-            <span>26–27 DEC 2026</span>
-            <span>KALYANI, WB</span>
+          <div class="slide">
+            <img src="assets/hero-arena.jpg" alt="Five Championships Stage" />
+            <div class="slide-overlay"></div>
+            <div class="slide-caption">
+              <span class="deck-tag">PAFI &amp; WB ASSOCIATIONS</span>
+              <h1>EIGHT DISCIPLINES. ONE CHAMPIONSHIP GROUND.</h1>
+              <p>Arm Wrestling, Strict Curl, Ego Lifting, Bodybuilding, Physique &amp; Strengthlifting.</p>
+              <div class="hero-cta-row">
+                <a href="#sports-events" class="btn btn-primary">Nominate Now</a>
+                <a href="#sponsorships" class="btn btn-white-outline">Sponsor Categories</a>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="assets/hero-arena.jpg" alt="52 Stalls and Brand Arena" />
+            <div class="slide-overlay"></div>
+            <div class="slide-caption">
+              <span class="deck-tag">DURGA PUJA GROUND · ITI MORE</span>
+              <h1>52 STALLS &amp; LIVE BRAND ARENA</h1>
+              <p>Put your fitness, nutrition, or lifestyle brand at the centre of Bengal fitness.</p>
+              <div class="hero-cta-row">
+                <a href="#sponsorships" class="btn btn-primary">View Packages</a>
+                <a href="#contacts" class="btn btn-white-outline">Book a Meeting</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-controls">
+            <button type="button" class="slider-btn" id="prevSlide" aria-label="Previous Slide">&lsaquo;</button>
+            <div class="slider-dots" id="sliderDots">
+              <button type="button" class="dot active" data-slide="0" aria-label="Slide 1"></button>
+              <button type="button" class="dot" data-slide="1" aria-label="Slide 2"></button>
+              <button type="button" class="dot" data-slide="2" aria-label="Slide 3"></button>
+            </div>
+            <button type="button" class="slider-btn" id="nextSlide" aria-label="Next Slide">&rsaquo;</button>
           </div>
         </div>
-      </div>
 
-      <div class="hero-editorial">
-        <div class="hero-editorial-inner">
-          <p class="eyebrow">O2XYZEN SUPERGYM PRESENTS</p>
-          <div class="deck-tag">SPONSORSHIP &amp; EVENT EDITION 2026</div>
-          <h1 class="hero-title">
-            BENGAL'S BIGGEST
-            <span class="text-red">STRENGTH</span>
-            SHOWDOWN
-          </h1>
-          <p class="hero-lead">
-            Two days. One ground. Five championships. Put your brand at the centre of it.
-          </p>
-
-          <div class="hero-cta-row">
-            <button type="button" class="btn btn-primary" data-open-modal="sponsor">Become a Sponsor</button>
-            <a href="championships.html" class="btn btn-outline">Explore Championships</a>
+        <!-- Side Grid Images -->
+        <div class="banner-side-grid">
+          <div class="grid-tile tile-dark">
+            <span class="tile-kicker">DATES</span>
+            <strong>26–27 DEC</strong>
+            <span>Sat &amp; Sun · 11 AM</span>
           </div>
-
-          <div class="hero-meta-grid">
-            <div class="meta-item">
-              <span class="meta-label">26–27 DEC</span>
-              <span class="meta-sub">Sat &amp; Sun · 11 AM</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">KALYANI</span>
-              <span class="meta-sub">Durga Puja Ground, ITI More</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">O2XYZEN</span>
-              <span class="meta-sub">Organised by O2XYZEN Supergym</span>
-            </div>
+          <div class="grid-tile tile-red">
+            <span class="tile-kicker">ATHLETES</span>
+            <strong>2,000+</strong>
+            <span>Participants Expected</span>
+          </div>
+          <div class="grid-tile tile-cream">
+            <span class="tile-kicker">VISITORS</span>
+            <strong>10,000+</strong>
+            <span>Two Full Days</span>
+          </div>
+          <div class="grid-tile tile-dark">
+            <span class="tile-kicker">GROUND</span>
+            <strong>52 STALLS</strong>
+            <span>ITI More, Kalyani</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 01 · The Event -->
-    <section class="section section-cream" id="event">
+    <!-- 3. About O2xygen Supergym & Its Location -->
+    <section class="section section-cream" id="about">
       <div class="container">
-        <div class="event-grid">
-          <div class="event-story">
-            <div class="packed-card">
-              <div class="packed-card-header">
-                <span class="badge-red">SEPT 2026 EDITION</span>
-                <span class="badge-dark">SOLD OUT VENUE</span>
-              </div>
-              <div class="packed-card-body">
-                <h3>O2XYZEN SUPERGYM</h3>
-                <p>Last edition, Sept 2026: one gym, packed wall to wall. Now expanding to a full-size outdoor ground with roads on all four sides.</p>
-                <div class="federation-pills">
-                  <span>PAFI</span>
-                  <span>WB Armwrestling Assoc.</span>
-                  <span>WB Strengthlifting Assoc.</span>
-                </div>
-              </div>
+        <div class="about-grid">
+          <div class="about-logo-card">
+            <div class="gym-logo-badge">
+              <span class="gym-o2">O2</span><span class="gym-xyz">XYZEN</span>
+              <span class="gym-sub">SUPERGYM · KALYANI</span>
+            </div>
+            <div class="about-location-box">
+              <span class="eyebrow">LOCATION</span>
+              <h3>DURGA PUJA GROUND, ITI MORE</h3>
+              <p>Kalyani, West Bengal · Full-size ground with roads on all four sides (North Road, Main Road, Lake Gate Road, Pari Road).</p>
+              <a href="venue.html" class="btn btn-outline btn-sm">View Full Field Map</a>
             </div>
           </div>
 
-          <div class="event-details">
-            <p class="eyebrow">01 · THE EVENT</p>
+          <div class="about-writing">
+            <p class="eyebrow">ABOUT O2XYZEN SUPERGYM</p>
             <h2 class="section-title">FROM ONE PACKED GYM TO A WHOLE GROUND</h2>
             <p class="section-copy">
-              Arm wrestlers, lifters, bodybuilders and physique athletes from across Bengal meet in Kalyani for two days of competition, backed by PAFI, the WB Armwrestling Association and the WB Strengthlifting Association.
+              What started inside O2xygen Supergym in September 2026 — packed wall to wall with Bengal's strongest lifters — now expands to Kalyani's iconic Durga Puja Ground at ITI More.
+            </p>
+            <p class="section-copy">
+              Backed by <strong>PAFI</strong>, the <strong>WB Armwrestling Association</strong>, and the <strong>WB Strengthlifting Association</strong>, SuperGym Classic 2026 brings together athletes, coaches, gym owners, and 10,000+ fans under one sky.
+            </p>
+            <div class="federation-pills-light">
+              <span>PAFI Official</span>
+              <span>WB Armwrestling Association</span>
+              <span>WB Strengthlifting Association</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Upcoming Event Banner (5-8 Slides Continuously Sliding - Row Animation) -->
+    <section class="marquee-section" id="upcoming-events" aria-label="Upcoming Event Highlights">
+      <div class="container marquee-header">
+        <p class="eyebrow">UPCOMING EVENT HIGHLIGHTS</p>
+        <span class="marquee-tag">26–27 DEC 2026 · LIVE SCHEDULE</span>
+      </div>
+      <div class="marquee-track-wrap">
+        <div class="marquee-track">
+          <!-- Set 1 (8 continuous slides) -->
+          <div class="marquee-card"><span class="mc-num">01</span><strong>ARM WRESTLING</strong><span>Men Open COC ₹20,000</span></div>
+          <div class="marquee-card"><span class="mc-num">02</span><strong>STRICT CURL</strong><span>First Time in Bengal</span></div>
+          <div class="marquee-card"><span class="mc-num">03</span><strong>EGO LIFTING</strong><span>Max-Weight Showdown</span></div>
+          <div class="marquee-card"><span class="mc-num">04</span><strong>BODYBUILDING</strong><span>Main Stage Spotlight</span></div>
+          <div class="marquee-card"><span class="mc-num">05</span><strong>PHYSIQUE</strong><span>Men's &amp; Women's</span></div>
+          <div class="marquee-card"><span class="mc-num">06</span><strong>DENIM MODEL</strong><span>Main Stage Showcase</span></div>
+          <div class="marquee-card"><span class="mc-num">07</span><strong>STRENGTHLIFTING</strong><span>WB Association Official</span></div>
+          <div class="marquee-card"><span class="mc-num">08</span><strong>INCLINE BENCH</strong><span>Open Heavy Press</span></div>
+          <!-- Duplicate Set for seamless infinite row animation -->
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">01</span><strong>ARM WRESTLING</strong><span>Men Open COC ₹20,000</span></div>
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">02</span><strong>STRICT CURL</strong><span>First Time in Bengal</span></div>
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">03</span><strong>EGO LIFTING</strong><span>Max-Weight Showdown</span></div>
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">04</span><strong>BODYBUILDING</strong><span>Main Stage Spotlight</span></div>
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">05</span><strong>PHYSIQUE</strong><span>Men's &amp; Women's</span></div>
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">06</span><strong>DENIM MODEL</strong><span>Main Stage Showcase</span></div>
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">07</span><strong>STRENGTHLIFTING</strong><span>WB Association Official</span></div>
+          <div class="marquee-card" aria-hidden="true"><span class="mc-num">08</span><strong>INCLINE BENCH</strong><span>Open Heavy Press</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Sports Events (SE 1 - SE 8 under one split box) -->
+    <section class="section section-light" id="sports-events">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">SPORTS EVENTS · SE 1 TO SE 8</p>
+            <h2 class="section-title">COMPETITIONS &amp; NOMINATIONS</h2>
+          </div>
+          <p class="section-aside">Select any event (SE 1–SE 8) to view its description, nomination fee, rules &amp; regulations, and event contact.</p>
+        </div>
+
+        <div class="se-split-box">
+          <!-- Left: SE 1 - SE 8 Selector -->
+          <div class="se-selector-list" role="tablist" aria-label="Sports Events SE1 to SE8">
+            <button type="button" class="se-tab active" data-se="se1" role="tab" aria-selected="true">
+              <span class="se-code">SE 1</span>
+              <span class="se-label">Arm Wrestling</span>
+            </button>
+            <button type="button" class="se-tab" data-se="se2" role="tab" aria-selected="false">
+              <span class="se-code">SE 2</span>
+              <span class="se-label">Strict Curl</span>
+            </button>
+            <button type="button" class="se-tab" data-se="se3" role="tab" aria-selected="false">
+              <span class="se-code">SE 3</span>
+              <span class="se-label">Ego Lifting</span>
+            </button>
+            <button type="button" class="se-tab" data-se="se4" role="tab" aria-selected="false">
+              <span class="se-code">SE 4</span>
+              <span class="se-label">Bodybuilding</span>
+            </button>
+            <button type="button" class="se-tab" data-se="se5" role="tab" aria-selected="false">
+              <span class="se-code">SE 5</span>
+              <span class="se-label">Men's &amp; Women's Physique</span>
+            </button>
+            <button type="button" class="se-tab" data-se="se6" role="tab" aria-selected="false">
+              <span class="se-code">SE 6</span>
+              <span class="se-label">Denim Model</span>
+            </button>
+            <button type="button" class="se-tab" data-se="se7" role="tab" aria-selected="false">
+              <span class="se-code">SE 7</span>
+              <span class="se-label">Strengthlifting</span>
+            </button>
+            <button type="button" class="se-tab" data-se="se8" role="tab" aria-selected="false">
+              <span class="se-code">SE 8</span>
+              <span class="se-label">Incline Bench Press</span>
+            </button>
+          </div>
+
+          <!-- Right: Description + XX (Form fill up, Price of nomination, Rules & Regulations, Contact Person) -->
+          <div class="se-detail-panel" id="seDetailPanel">
+            <div class="se-detail-top">
+              <div>
+                <span class="se-badge" id="seBadge">SE 1 · PAFI &amp; WB ARMWRESTLING</span>
+                <h3 id="seTitle">ARM WRESTLING CHAMPIONSHIP</h3>
+              </div>
+              <div class="se-price-pill">
+                <span>Nomination Fee</span>
+                <strong id="sePrice">On Registration</strong>
+              </div>
+            </div>
+
+            <p class="se-desc" id="seDesc">
+              Official PAFI and WB Armwrestling Association championship featuring Right &amp; Left hand categories, Junior, Women, and Men Open Champion of Champions (COC) for ₹20,000.
             </p>
 
-            <div class="stats-grid">
-              <div class="stat-box">
-                <div class="stat-num" data-count="2000" data-suffix="+">2,000+</div>
-                <div class="stat-label">PARTICIPANTS EXPECTED</div>
+            <div class="se-rules-box">
+              <h4>Rules &amp; Regulations</h4>
+              <ul id="seRules">
+                <li>Official PAFI &amp; WB Armwrestling Association table rules apply.</li>
+                <li>Weigh-in begins at 9:30 AM on event day; bring valid government ID.</li>
+                <li>Elbow must remain on the pad; foul rules strictly enforced by referees.</li>
+              </ul>
+            </div>
+
+            <div class="se-meta-footer">
+              <div class="se-contact-pill">
+                <span>Event Contact Person:</span>
+                <strong id="seContact">Subhajit Dey</strong>
               </div>
-              <div class="stat-box">
-                <div class="stat-num" data-count="10000" data-suffix="+">10,000+</div>
-                <div class="stat-label">VISITORS EXPECTED</div>
+              <button type="button" class="btn btn-primary" id="seRegisterBtn">Fill Nomination Form</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Sponsorship Category & Its Price (Banner + Search + Specific Deliverables) -->
+    <section class="section section-dark" id="sponsorships">
+      <div class="container">
+        <div class="sponsor-arch-grid">
+          <!-- Left: Simple Banner & Search Button to Select Category -->
+          <div class="sponsor-search-col">
+            <div class="sponsor-simple-banner">
+              <p class="eyebrow">SPONSORSHIP CATEGORIES</p>
+              <h2 class="section-title text-white">FIND YOUR BRAND POSITION</h2>
+              <p class="text-muted-light">Search or select any sponsorship category to see its exact price and what your brand receives.</p>
+            </div>
+
+            <div class="sponsor-search-box">
+              <label for="sponsorSearchInput" class="sr-only">Search sponsorship category</label>
+              <input type="text" id="sponsorSearchInput" placeholder="Search category (e.g. Title, Green Room, Gate, LED)..." />
+            </div>
+
+            <div class="sponsor-category-list" id="sponsorCategoryList">
+              <!-- Populated/synced via JS -->
+            </div>
+          </div>
+
+          <!-- Right: Specific Deliverables ("what all the category of sponsor will get") -->
+          <div class="sponsor-deliverables-col">
+            <div class="deliverables-card" id="deliverablesCard">
+              <div class="deliv-header">
+                <div>
+                  <span class="deliv-tag" id="delivTag">EXCLUSIVE TIER · ONE BRAND ONLY</span>
+                  <h3 id="delivTitle">TITLE SPONSOR</h3>
+                </div>
+                <div class="deliv-price" id="delivPrice">₹3,00,000</div>
               </div>
-              <div class="stat-box">
-                <div class="stat-num" data-count="5" data-pad="2">05</div>
-                <div class="stat-label">CHAMPIONSHIPS · 2 DAYS</div>
+              <p class="deliv-summary" id="delivSummary">
+                One brand only. Your name leads Super Gym Classic 2026 across all stages, media, and ground branding.
+              </p>
+              <div class="deliv-list-wrap">
+                <h4>What Your Brand Gets (With Full Host Support):</h4>
+                <ul class="deliv-list" id="delivList"></ul>
               </div>
-              <div class="stat-box">
-                <div class="stat-num" data-count="52">52</div>
-                <div class="stat-label">STALLS ON THE GROUND</div>
+              <div class="deliv-actions">
+                <button type="button" class="btn btn-primary" id="delivInquireBtn">Book This Category</button>
+                <a href="sponsorships.html" class="btn btn-outline btn-sm">Full Sponsorship Deck</a>
               </div>
             </div>
           </div>
@@ -161,103 +336,176 @@
       </div>
     </section>
 
-    <!-- 03 · The Opportunity -->
-    <section class="section section-dark" id="opportunity">
+    <!-- 7. Top View of Stalls (Interactive Stall Map + Auto-Blocked Occupied Stalls + Search) -->
+    <section class="section section-cream" id="stalls-topview">
       <div class="container">
-        <p class="eyebrow">03 · THE OPPORTUNITY</p>
-        <h2 class="section-title text-white">ONE GROUND. EVERY NAME IN BENGAL FITNESS.</h2>
-        <p class="section-copy text-muted-light">
-          The best network-building opportunity of the year for any brand in fitness, nutrition, apparel or lifestyle.
-        </p>
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">TOP VIEW OF STALLS · 52 EXHIBITOR BOOTHS</p>
+            <h2 class="section-title">SELECT &amp; CHECK STALL AVAILABILITY</h2>
+          </div>
+          <p class="section-aside">Occupied stalls are automatically blocked. Search by stall number (e.g. A3, B7) or zone to check availability.</p>
+        </div>
 
-        <div class="opportunity-grid">
-          <div class="opp-card">
-            <span class="opp-kicker">COMPETE</span>
-            <h3>ATHLETES &amp; COACHES</h3>
-            <p>2,000+ lifters, arm wrestlers and physique athletes from across Bengal.</p>
+        <div class="stalls-arch-grid">
+          <!-- Left: Top View Map Grid -->
+          <div class="stall-map-panel">
+            <div class="stall-legend-bar">
+              <span><i class="dot-avail"></i> Available</span>
+              <span><i class="dot-selected"></i> Selected</span>
+              <span><i class="dot-booked"></i> Occupied (Blocked)</span>
+            </div>
+
+            <div class="topview-ground">
+              <div class="tv-zone">
+                <div class="tv-zone-label zone-c-bg">C ZONE (10'×7' · ₹15,000) — North / Arm Wrestling</div>
+                <div class="tv-row" id="zoneCRow"></div>
+              </div>
+
+              <div class="tv-middle-split">
+                <div class="tv-arena-box">
+                  <strong>MAIN GROUND ARENA</strong>
+                  <span>Main Stage · Ego Lifting · Strict Curl · Selfie Zone</span>
+                </div>
+                <div class="tv-zone">
+                  <div class="tv-zone-label zone-d-bg">D ZONE (10'×7' · ₹15,000) — Center</div>
+                  <div class="tv-row" id="zoneDRow"></div>
+                </div>
+                <div class="tv-zone">
+                  <div class="tv-zone-label zone-b-bg">B ZONE (10'×7' · ₹15,000) — East Entry</div>
+                  <div class="tv-row" id="zoneBRow"></div>
+                </div>
+              </div>
+
+              <div class="tv-zone">
+                <div class="tv-zone-label zone-a-bg">A ZONE (10'×8' · ₹20,000) — South / Lifting Stage</div>
+                <div class="tv-row" id="zoneARow"></div>
+              </div>
+            </div>
           </div>
-          <div class="opp-card">
-            <span class="opp-kicker">DECIDE</span>
-            <h3>GYM OWNERS</h3>
-            <p>The people who choose what their members buy, use and wear.</p>
-          </div>
-          <div class="opp-card">
-            <span class="opp-kicker">CHEER</span>
-            <h3>FANS &amp; FAMILIES</h3>
-            <p>10,000+ visitors expected across two full days.</p>
-          </div>
-          <div class="opp-card">
-            <span class="opp-kicker">GOVERN</span>
-            <h3>FEDERATIONS</h3>
-            <p>PAFI, WB Armwrestling and WB Strengthlifting officials.</p>
+
+          <!-- Right: Banner Picture + Search Category to Check Booked Status -->
+          <div class="stall-search-panel">
+            <div class="stall-banner-card">
+              <img src="assets/hero-arena.jpg" alt="SuperGym Classic Exhibitor Stalls" />
+              <div class="stall-banner-overlay">
+                <span>52 STALLS · A–D ZONES</span>
+                <strong>LIVE STALL CHECKER</strong>
+              </div>
+            </div>
+
+            <div class="stall-checker-box">
+              <label for="stallSearchInput">Search Stall ID or Zone (e.g. A1, B4, C Zone)</label>
+              <div class="stall-search-row">
+                <input type="text" id="stallSearchInput" placeholder="Enter Stall ID (e.g. A2, B5)..." />
+                <select id="stallZoneFilter" aria-label="Filter by Zone">
+                  <option value="ALL">All Zones</option>
+                  <option value="A">A Zone (₹20,000)</option>
+                  <option value="B">B Zone (₹15,000)</option>
+                  <option value="C">C Zone (₹15,000)</option>
+                  <option value="D">D Zone (₹15,000)</option>
+                </select>
+              </div>
+
+              <div class="stall-status-result" id="stallStatusResult">
+                <span class="status-pill available" id="stallStatusPill">AVAILABLE</span>
+                <h4 id="selectedStallTitle">Select a stall on the map or search above</h4>
+                <p id="selectedStallMeta">Click any green/open stall to reserve it. Red/crossed stalls are already occupied and blocked.</p>
+                <button type="button" class="btn btn-primary btn-sm" id="bookStallBtn" disabled>Book Selected Stall</button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Explore Pages -->
-    <section class="section section-light" id="explore">
+    <!-- 8. Contacted Persons (Picture, WhatsApp, Calendar & Time to Book Meeting) -->
+    <section class="section section-light" id="contacts">
       <div class="container">
-        <p class="eyebrow">EXPLORE THE FESTIVAL</p>
-        <h2 class="section-title">COMPETE, SPONSOR OR EXHIBIT</h2>
-        <div class="overview-cards-grid">
-          <div class="overview-card">
-            <span class="overview-card-kicker">01 · THE GAMES</span>
-            <h3>FIVE CHAMPIONSHIPS</h3>
-            <p>Arm Wrestling (₹20,000 Men Open COC), Strict Curl, Ego Lifting, Fitness Championship, and Strengthlifting.</p>
-            <a href="championships.html" class="btn btn-outline btn-sm">View Championships</a>
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">CONTACT PERSONS</p>
+            <h2 class="section-title">CONNECT OR BOOK A MEETING</h2>
           </div>
-          <div class="overview-card">
-            <span class="overview-card-kicker">02 · SPONSORSHIPS</span>
-            <h3>PARTNER PACKAGES</h3>
-            <p>From Title Sponsor (₹3,00,000) and Premium Front-Row positions to Green Room Partner and Game Sponsors.</p>
-            <a href="sponsorships.html" class="btn btn-primary btn-sm">Explore Packages</a>
-          </div>
-          <div class="overview-card">
-            <span class="overview-card-kicker">03 · THE GROUND</span>
-            <h3>FIELD MAP &amp; STALLS</h3>
-            <p>Interactive map of Durga Puja Ground, ITI More with sponsor pins 1–9, venue branding rates, and 52 exhibitor stalls.</p>
-            <a href="venue.html" class="btn btn-outline btn-sm">Open Field Map</a>
-          </div>
+          <p class="section-aside">Reach out directly on WhatsApp or pick a date &amp; time slot to schedule a meeting with our team.</p>
         </div>
-      </div>
-    </section>
 
-    <!-- Final CTA Banner -->
-    <section class="section section-red-banner">
-      <div class="container cta-banner-inner">
-        <div>
-          <p class="eyebrow eyebrow-white">26–27 DEC 2026 · KALYANI</p>
-          <h2 class="section-title text-white">READY TO STEP ONTO THE GROUND?</h2>
-          <p class="cta-banner-sub">Lock in your sponsorship position, book a stall, or register your interest as a competitor.</p>
-        </div>
-        <div class="cta-banner-actions">
-          <button type="button" class="btn btn-dark" data-open-modal="sponsor">Book Sponsorship / Stall</button>
-          <button type="button" class="btn btn-white-outline" data-open-modal="athlete">Athlete Registration</button>
+        <div class="contacts-grid">
+          <article class="contact-card">
+            <div class="contact-avatar">SD</div>
+            <span class="contact-role">Event Lead &amp; Coordinator</span>
+            <h3>Subhajit Dey</h3>
+            <div class="contact-actions">
+              <a href="https://wa.me/916290849572?text=Hi%20Subhajit%2C%20I%20have%20an%20inquiry%20for%20SuperGym%20Classic%202026" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp</a>
+              <button type="button" class="btn btn-outline btn-sm" data-book-meeting="Subhajit Dey">Book Meeting</button>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-avatar">NH</div>
+            <span class="contact-role">Athlete &amp; Operations Desk</span>
+            <h3>Neha</h3>
+            <div class="contact-actions">
+              <a href="https://wa.me/916290849572?text=Hi%20Neha%2C%20I%20have%20an%20inquiry%20for%20SuperGym%20Classic%202026" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp</a>
+              <button type="button" class="btn btn-outline btn-sm" data-book-meeting="Neha">Book Meeting</button>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-avatar">AG</div>
+            <span class="contact-role">Competitions &amp; Ground Ops</span>
+            <h3>Amit Kumar Ghosh</h3>
+            <div class="contact-actions">
+              <a href="https://wa.me/916290849572?text=Hi%20Amit%2C%20I%20have%20an%20inquiry%20for%20SuperGym%20Classic%202026" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp</a>
+              <button type="button" class="btn btn-outline btn-sm" data-book-meeting="Amit Kumar Ghosh">Book Meeting</button>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-avatar">SM</div>
+            <span class="contact-role">Sponsorship &amp; Brand Collaborator</span>
+            <h3>Susha Kumar Mandal</h3>
+            <div class="contact-actions">
+              <a href="https://wa.me/916290849572?text=Hi%20Susha%2C%20I%20want%20to%20discuss%20Sponsorship%20for%20SuperGym%20Classic%202026" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp</a>
+              <button type="button" class="btn btn-outline btn-sm" data-book-meeting="Susha Kumar Mandal">Book Meeting</button>
+            </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- 9. Footer (Contact, Email, Socials I / F / Y / E) -->
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div>
         <div class="brand-lockup footer-brand">
-          <span class="brand-super">SUPER</span><span class="brand-gym">GYM</span>
-          <span class="brand-sub">CLASSIC 2026</span>
+          <span class="brand-super">O2XYZEN</span><span class="brand-gym">SUPERGYM</span>
         </div>
-        <p class="footer-note">Organised by O2XYZEN Supergym · Durga Puja Ground, ITI More, Kalyani</p>
+        <p class="footer-note">SuperGym Classic 2026 · Durga Puja Ground, ITI More, Kalyani, West Bengal</p>
+        <p class="footer-contact-line">
+          Contact: <a href="tel:+916290849572">+91 62908 49572</a> &nbsp;·&nbsp;
+          Email: <a href="mailto:o2xyzensupergym@gmail.com">o2xyzensupergym@gmail.com</a>
+        </p>
       </div>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="championships.html">Championships</a>
-        <a href="sponsorships.html">Sponsorships</a>
-        <a href="venue.html">Field Map &amp; Stalls</a>
+
+      <div class="footer-right">
+        <div class="social-pills" aria-label="Social Links">
+          <a href="#contacts" class="social-pill" title="Instagram" aria-label="Instagram">I</a>
+          <a href="#contacts" class="social-pill" title="Facebook" aria-label="Facebook">F</a>
+          <a href="#contacts" class="social-pill" title="YouTube" aria-label="YouTube">Y</a>
+          <a href="mailto:o2xyzensupergym@gmail.com" class="social-pill" title="Email" aria-label="Email">E</a>
+        </div>
+        <div class="footer-links">
+          <a href="championships.html">Championships</a>
+          <a href="sponsorships.html">Sponsorships</a>
+          <a href="venue.html">Field Map</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Inquiry / Registration Modal -->
+  <!-- Inquiry / Nomination Modal -->
   <div class="modal-backdrop" id="inquiryModal" hidden aria-hidden="true">
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
@@ -266,7 +514,7 @@
 
       <div class="modal-tabs" role="tablist">
         <button type="button" class="modal-tab active" data-tab="sponsor">Sponsor / Stall</button>
-        <button type="button" class="modal-tab" data-tab="athlete">Athlete Registration</button>
+        <button type="button" class="modal-tab" data-tab="athlete">Athlete Nomination</button>
       </div>
 
       <form id="inquiryForm" class="inquiry-form">
@@ -283,39 +531,64 @@
           <input type="text" id="brandName" name="brandName" placeholder="Brand or organisation" />
         </div>
         <div class="form-row">
-          <label for="interestSelect" id="interestLabel">Selected Position / Zone</label>
-          <select id="interestSelect" name="interest">
-            <option value="Welcome Gate (₹1,00,000)">1 · Welcome Gate (₹1,00,000)</option>
-            <option value="Back Stage, main stage (₹1,50,000)">2 · Back Stage, main stage (₹1,50,000)</option>
-            <option value="Green Room (On request)">3 · Green Room (On request)</option>
-            <option value="Selfie Zone (₹40,000)">4 · Selfie Zone (₹40,000)</option>
-            <option value="LED Giant Screen, 30 sec (₹5,000)">5 · LED Giant Screen, 30 sec (₹5,000)</option>
-            <option value="Branding Towers ×6 (₹30,000 each)">6 · Branding Towers ×6 (₹30,000 each)</option>
-            <option value="Box Pillars ×14 (₹10,000 each)">7 · Box Pillars ×14 (₹10,000 each)</option>
-            <option value="Emergency Gate (₹50,000)">8 · Emergency Gate (₹50,000)</option>
-            <option value="Back Gate (On request)">9 · Back Gate (On request)</option>
-            <option value="A Zone Stall (10'x8' - ₹20,000)">A Zone Stall (10'×8' · ₹20,000)</option>
-            <option value="B Zone Stall (10'x7' - ₹15,000)">B Zone Stall (10'×7' · ₹15,000)</option>
-            <option value="C Zone Stall (10'x7' - ₹15,000)">C Zone Stall (10'×7' · ₹15,000)</option>
-            <option value="D Zone Stall (10'x7' - ₹15,000)">D Zone Stall (10'×7' · ₹15,000)</option>
-          </select>
+          <label for="interestSelect" id="interestLabel">Selected Category / Stall</label>
+          <select id="interestSelect" name="interest"></select>
         </div>
         <div class="form-row">
-          <label for="notes">Additional Notes</label>
-          <textarea id="notes" name="notes" rows="2" placeholder="Weight category, brand requirements, or questions..."></textarea>
+          <label for="notes">Notes / Weight Category</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Any details or questions..."></textarea>
         </div>
-        <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+        <button type="submit" class="btn btn-primary btn-full">Submit</button>
       </form>
 
       <div id="formSuccess" class="form-success" hidden>
         <div class="success-icon">&#10003;</div>
         <h3>Inquiry Ready!</h3>
         <p id="successSummary"></p>
-        <button type="button" class="btn btn-outline btn-sm" id="copySummaryBtn">Copy Inquiry Summary</button>
+        <button type="button" class="btn btn-outline btn-sm" id="copySummaryBtn">Copy Summary</button>
       </div>
     </div>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <!-- Calendar & Time Meeting Modal -->
+  <div class="modal-backdrop" id="meetingModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="meetingModalTitle">
+      <button type="button" class="modal-close" id="meetingCloseBtn" aria-label="Close meeting modal">&times;</button>
+      <p class="eyebrow">SCHEDULE A MEETING</p>
+      <h2 class="modal-title" id="meetingModalTitle">BOOK WITH <span id="meetingPersonName">TEAM</span></h2>
+      <form id="meetingForm" class="inquiry-form">
+        <div class="form-row">
+          <label for="meetVisitorName">Your Name *</label>
+          <input type="text" id="meetVisitorName" required placeholder="Your name" />
+        </div>
+        <div class="form-row">
+          <label for="meetVisitorPhone">WhatsApp / Phone *</label>
+          <input type="tel" id="meetVisitorPhone" required placeholder="+91 98XXX XXXXX" />
+        </div>
+        <div class="form-row">
+          <label for="meetDate">Preferred Date *</label>
+          <input type="date" id="meetDate" required />
+        </div>
+        <div class="form-row">
+          <label for="meetTime">Preferred Time Slot *</label>
+          <select id="meetTime" required>
+            <option value="11:00 AM – 12:00 PM">11:00 AM – 12:00 PM</option>
+            <option value="12:30 PM – 01:30 PM">12:30 PM – 01:30 PM</option>
+            <option value="03:00 PM – 04:00 PM">03:00 PM – 04:00 PM</option>
+            <option value="05:00 PM – 06:00 PM">05:00 PM – 06:00 PM</option>
+            <option value="06:30 PM – 07:30 PM">06:30 PM – 07:30 PM</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Confirm Meeting Slot</button>
+      </form>
+      <div id="meetingSuccess" class="form-success" hidden>
+        <div class="success-icon">&#10003;</div>
+        <h3>Meeting Slot Requested!</h3>
+        <p id="meetingSummary"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=5"></script>
 </body>
 </html>
