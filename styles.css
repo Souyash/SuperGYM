@@ -2630,3 +2630,24 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+.contact-photo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  margin-bottom: 0.9rem;
+  border: 3px solid var(--red);
+}
+
+.contact-phone {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin: -0.5rem 0 1rem;
+}
+
+.contact-phone:hover {
+  color: var(--red);
+}
